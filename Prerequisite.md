@@ -2,29 +2,38 @@ To run the project code, please ensure that you have met the prerequisites below
 We **highly recommend you use our pre-built docker image**  to reproduce this project. \
 If you want to add any additional packages in the docker images, we also provide the option to build the docker image from local.
 
+<p align="right">
+(:star:: recommended methods)
+</p>
+
 ## Contents
 * [System level dependencies](#System-level-dependencies)
 * [Option I. Install the dependencies directly](#option-i-install-the-dependencies-directly)
-* [Option II. Use pre-built docker image](#option-ii-use-pre-built-docker-image)
+* [Option II. Use pre-built docker image :star:](#option-ii-use-pre-built-docker-image)
 * [Option III. Build the docker image from local](#option-iii-build-the-docker-image-from-local)
 ---
 
 ## System level dependencies
-For user who do not use docker
-> - Ubuntu 18.04
-> - Nvidia driver >= 410.48
-> - ROS melodic (full-desktop version)
-> - Gazebo 9
-> - Python2.7 & Python3
-> - pip2 & pip3 tools
-> - Pytorch >= 1.2.0 & torchvision >= 0.4.0
+<details>
+  <summary>For people who are not docker user</summary>
 
-For user who use docker
-> - Ubuntu 16.04 / 18.04
-> - Nvidia driver >= 410.48
-> - Docker >= 19.03.13
-> - Nvidia-docker >= 2.5.0
+  > - Ubuntu 18.04
+  > - Nvidia driver >= 410.48
+  > - ROS melodic (full-desktop version)
+  > - Gazebo 9
+  > - Python2.7 & Python3
+  > - pip2 & pip3 tools
+  > - Pytorch >= 1.2.0 & torchvision >= 0.4.0
+</details>
 
+<details>
+  <summary>For docker user :star:</summary>
+
+  > - Ubuntu 16.04 / 18.04
+  > - Nvidia driver >= 410.48
+  > - Docker >= 19.03.13
+  > - Nvidia-docker >= 2.5.0
+</details>
 
 
 ## Option I. Install the dependencies directly
@@ -61,7 +70,7 @@ source compile_py36.sh
 ```
 
 
-## Option II. Use pre-built docker image
+## Option II. Use pre-built docker image :star:
 ```bash
 # Option a. docker image for PC (amd64)
 docker pull coolcat647/walker-docker:cuda10.0
