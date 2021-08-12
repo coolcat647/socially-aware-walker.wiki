@@ -5,8 +5,8 @@ All of the parts correspond with **ROS packages** existing in this workspace.
 <img src="https://github.com/coolcat647/socially-aware-walker/raw/master/figures/walker_system_architecture.png" width="75%" />
 </p>
 
-|Module          | Corresponding packages | Main launch file   |
-| :------------- | :-------------         | :----------------- |
+|Module            | Corresponding packages | Main launch file   |
+| :--------------- | :------------- | :----------------- |
 |Pedestrian tracking pipeline | [deep_learning/yolov4_pytorch][yolov4_pytorch]<br/> [active_walker][active_walker]<br/> [multi_object_tracking][multi_object_tracking] | ``` roslaunch multi_object_tracking mot2d_sim.launch ``` or<br/> ``` roslaunch multi_object_tracking mot2d_real.launch``` |
 |Socially aware <br/>personal space generator | [control/path_finding][path_finding] | (merged to the following instruction) |
 |Trajectory planner | [control/path_finding][path_finding] | ``` astar_path_finding_only_scan.launch``` or<br/> ```astar_path_finding_with_original_proxemics.launch``` or<br/> ```astar_path_finding_with_social_proxemics.launch ``` or<br/> ``` astar_path_finding_comfort_based.launch``` |
