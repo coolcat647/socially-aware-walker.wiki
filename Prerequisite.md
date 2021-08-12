@@ -1,4 +1,4 @@
-To run the project code, please ensure that you have met the prerequisites below. \
+To run the project code, please ensure that you have met the prerequisites below.
 We **highly recommend you use our pre-built docker image**  to reproduce this project. \
 If you want to add any additional packages in the docker images, we also provide the option to build the docker image from local.
 
