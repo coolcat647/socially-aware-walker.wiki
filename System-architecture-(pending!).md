@@ -2,7 +2,7 @@ This page shows the system architecture of my walking assist robot.
 All of the parts correspond with **ROS packages** existing in this workspace.
 
 <p>
-<img src="https://github.com/coolcat647/socially-aware-walker/raw/master/figures/walker_system_architecture.png" width="60%" />
+<img src="https://github.com/coolcat647/socially-aware-walker/raw/master/figures/walker_system_architecture.png" width="75%" />
 </p>
 
 |Module          | Corresponding packages | Main launch file   |
