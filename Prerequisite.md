@@ -4,9 +4,9 @@ If you want to add any additional packages in the docker images, we also provide
 
 ## Contents
 * [System level dependencies](#System-level-dependencies)
-* [Option I. Install the dependencies directly](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-i-install-the-dependencies-directly)
-* [Option II. Use pre-built docker image](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-ii-use-pre-built-docker-image)
-* [Option III. Build the docker image from local](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-iii-build-the-docker-image-from-local)
+* [Option I. Install the dependencies directly](#option-i-install-the-dependencies-directly)
+* [Option II. Use pre-built docker image](#option-ii-use-pre-built-docker-image)
+* [Option III. Build the docker image from local](#option-iii-build-the-docker-image-from-local)
 ---
 
 ## System level dependencies
