@@ -1,10 +1,8 @@
 To run the project code, please ensure that you have met the prerequisites below.
 We **highly recommend you use our pre-built docker image**  to reproduce this project. \
-If you want to add any additional packages in the docker images, we also provide the option to build the docker image from local.
+If you want to add extra dependencies, we also provide the instructions to build the docker image from local.
 
-<p align="right">
 (:star:: recommended methods)
-</p>
 
 ## Contents
 * [System level dependencies](#System-level-dependencies)
