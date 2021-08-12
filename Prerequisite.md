@@ -3,7 +3,7 @@ We **highly recommend you use our pre-built docker image**  to reproduce this pr
 If you want to add any additional packages in the docker images, we also provide the option to build the docker image from local.
 
 ## Contents
-* [System level dependencies](https://github.com/coolcat647/active-walker/wiki/Prerequisite#System-level-dependencies)
+* [System level dependencies](#System-level-dependencies)
 * [Option I. Install the dependencies directly](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-i-install-the-dependencies-directly)
 * [Option II. Use pre-built docker image](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-ii-use-pre-built-docker-image)
 * [Option III. Build the docker image from local](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-iii-build-the-docker-image-from-local)
