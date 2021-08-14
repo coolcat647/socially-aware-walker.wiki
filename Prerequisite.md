@@ -34,9 +34,9 @@ If you want to add extra dependencies, we also provide the instructions to build
 </details>
 
 
-## Option I. Install the dependencies directly
+## Option I. Install the dependencies on your pc directly
 
-a. Other dependencies (Please check out "Trouble shooting section" once you get installation problem.)
+Step.1 Install dependencies (Please check out "Trouble shooting section" once you get installation problem.)
 ```bash
 $ sudo apt-get install -y libavcodec-dev \
   gfortran \
@@ -61,7 +61,7 @@ $ pip3 install --user rospkg \
   filterpy==1.4.5 \
   gdown
 ```
-c. Compile the ROS workspace
+Step.2 Compile the ROS workspace
 ```bash
 # In the catkin_ws/
 source compile_py36.sh
