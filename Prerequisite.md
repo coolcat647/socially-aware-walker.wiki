@@ -38,7 +38,7 @@ If you want to add extra dependencies, we also provide the instructions to build
 
 Step.1 Install dependencies (Please check out "Trouble shooting section" once you get installation problem.)
 ```bash
-$ sudo apt-get install -y libavcodec-dev \
+sudo apt-get install -y libavcodec-dev \
   gfortran \
   llvm-8 \
   libswscale-dev \
@@ -51,9 +51,9 @@ $ sudo apt-get install -y libavcodec-dev \
   python-pip \
   python3-pip
 
-$ pip2 install --user empy
+pip2 install --user empy
 
-$ pip3 install --user rospkg \
+pip3 install --user rospkg \
   empy \
   llvmlite==0.32.1 \
   numba==0.43.1 \
@@ -64,7 +64,7 @@ $ pip3 install --user rospkg \
 Step.2 Compile the ROS workspace
 ```bash
 # In the catkin_ws/
-source compile_py36.sh
+source compile_py36.sh   # (takes ~10 mins)
 ```
 
 
