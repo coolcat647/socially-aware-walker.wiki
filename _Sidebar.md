@@ -1,4 +1,5 @@
 * [Home](https://github.com/coolcat647/socially-aware-walker/wiki/Home)
 * [Prerequisite](https://github.com/coolcat647/socially-aware-walker/wiki/Prerequisite)
-* [System architecture (pending!)](https://github.com/coolcat647/socially-aware-walker/wiki/System-architecture-(pending!))
+* [System architecture](https://github.com/coolcat647/socially-aware-walker/wiki/System-architecture)
+* [Tutorial for robot simulation](https://github.com/coolcat647/socially-aware-walker/wiki/Tutorial-for-the-robot-simulation)
 * [Hardware list](https://github.com/coolcat647/socially-aware-walker/wiki/Hardware-list)
